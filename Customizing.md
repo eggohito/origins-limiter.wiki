@@ -26,7 +26,7 @@ Name       | Description
 This datapack library also provides score holders that you can modify or read the value of from the scoreboard objectives listed above.
 
 Name                                | Description
-------------------------------------|------------
+:----------------------------------:|------------
 Score Holders in <br> `o-l.max`     | The score of the score holders in the `o-l.max` scoreboard objective **can be modified.**
 Score Holders in <br> `o-l.cur`     | The score of the score holders in the `o-l.cur` scoreboard objective **cannot be modified.**
 `updateInterval` in <br> `o-l.main` | Determines how fast the score of the score holders in the `o-l.cur` scoreboard objective is updated in ticks.
