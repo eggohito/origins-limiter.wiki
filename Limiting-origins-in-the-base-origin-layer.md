@@ -1,30 +1,3 @@
-## Using as a Dependency
-
-This datapack library uses [Lantern load](https://github.com/LanternMC/Load) in order to sort the load order of the datapacks that may depend on the datapack library.
-
-In order to ensure that your datapack's load function will load *after* the datapack library, you can put your load function in the `#load:post_load` (`data/load/tags/functions/post_load.json`) function tag after you've copied and pasted the `load` and `minecraft` folders from the [Lantern Load](https://github.com/LanternMC/Load) GitHub repository to your datapack.
-
-<details>
-<summary>Example (click me!)</summary>
-
-```json
-{
-    "values": [
-        "namespace:path/to/function"
-    ]
-}
-```
-* `namespace` being the name of the folder that you're using in your datapack's `data` folder. <br>
-(e.g: in `data/example`, `example` will be the `namespace` folder.)
-* `path/to/function` being the function that you're using to load stuff. <br>
-(e.g: in `data/example/functions/load.mcfunction`, `example:load` will be the full namespace, path and ID of the function.)
-
-</details>
-
-<br>
-
-## Limiting origins in the `origins:origin` layer
-
 In the following steps, we'll be using [this datapack](https://github.com/eggohito/origins-limiter/tree/example/test_origin) as our reference.
 
 <br>
