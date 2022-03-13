@@ -52,6 +52,7 @@ After copying and pasting the said folders to the `data` folder of your datapack
 (e.g: in `data/example/functions/load.mcfunction`, `example:load` will be the full namespace, path and ID of the function.)
 
 </details>
+<br>
 
 If you want to check if a specific version of the datapack library is loaded, you can check the scores of the `origins-limiter.major`, `origins-limiter.minor` and/or `origins-limiter.patch` score holders in the `load` (or `load.status` if you're using the version for 1.17.x) scoreboard objective.
 
