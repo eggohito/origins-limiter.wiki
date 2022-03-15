@@ -1,5 +1,3 @@
-> ### ⚠️ This page is currently work in progress!
-
 There are two ways you can use this datapack library as a dependency: you can either bundle the datapack library or use it as a standalone `.zip` and check for the version of the loaded datapack library.
 <br>
 
