@@ -5,8 +5,7 @@
     * [Scoreboard Objectives](https://github.com/eggohito/origins-limiter/wiki/Customizing#scoreboard-objectives)
     * [Score Holders](https://github.com/eggohito/origins-limiter/wiki/Customizing#score-holders)
 ---
-* ### [Using as a Dependency](https://github.com/eggohito/origins-limiter/wiki/Using-as-a-Dependency)
----
 * ### How to Use
+    * [Initial setup](https://github.com/eggohito/origins-limiter/wiki/Initial-setup)
     * [Limiting origins in the base origin layer](https://github.com/eggohito/origins-limiter/wiki/Limiting-origins-in-the-base-origin-layer)
     * [Limiting origins in custom origin layers](https://github.com/eggohito/origins-limiter/wiki/Limiting-origins-in-custom-origin-layers)
