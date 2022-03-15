@@ -1,4 +1,4 @@
-In the following steps, we'll be using [this datapack](https://github.com/eggohito/origins-limiter/tree/example/test_origin) as our reference.
+In the following steps, we'll be using [this datapack](https://github.com/eggohito/origins-limiter/tree/example/latest) as our reference.
 
 <br>
 
