@@ -3,7 +3,7 @@ There are two ways you can use this datapack library as a dependency: you can ei
 
 ## Bundling
 
-This is the recommended method for using this datapack library as a dependency. To start off, download the release marked with 'API' in the [releases](https://github.com/eggohito/origins-limiter/releases) section of the GitHub repository. Then, you'll need to unzip the `.zip` file.
+**This is the recommended method for using this datapack library as a dependency**. To start off, download the release marked with 'API' in the [releases](https://github.com/eggohito/origins-limiter/releases) section of the GitHub repository. Then, you'll need to unzip the `.zip` file.
 
 After unzipping the `.zip` file, you can copy the contents of the `data` folder of the datapack library and paste it to the `data` folder of **your** datapack. There's an additional step that you'll have to do if you're using the `#minecraft:load` (`data/minecraft/tags/functions/load.json`) function tag.
 
