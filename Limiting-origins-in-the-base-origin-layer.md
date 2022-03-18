@@ -1,4 +1,4 @@
-In the following steps, we'll be using [this datapack](https://github.com/eggohito/origins-limiter/tree/example/latest) as our reference.
+In the following steps, we'll be using [this datapack](https://github.com/eggohito/origins-limiter/tree/example/latest) as our **template**.
 
 <br>
 
@@ -102,7 +102,21 @@ In this example, we'll be checking if the player has the `example:origin` origin
 
 ```json
 {
+    "order": 1,
+    "name": "confirmed Origin",
+    "missing_name": "None",
+    "missing_description": " ",
     "origins": [
+        {
+            "condition": {
+                "type": "origins:constant",
+                "value": false
+            },
+            "origins": [
+                "origins-limiter:empty",
+                "origins-limiter:pass"
+            ]
+        },
         {
             "condition": {
                 "type": "origins:and",
@@ -150,7 +164,9 @@ In this example, we'll be checking if the player has the `example:origin` origin
                 "origins-limiter:status/restrict"
             ]
         }
-    ]
+    ],
+    "auto_choose": true,
+    "hidden": false
 }
 ```
 
